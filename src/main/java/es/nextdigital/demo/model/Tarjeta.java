@@ -18,6 +18,7 @@ public class Tarjeta {
     private String pin;
     private Boolean activa;
     private Boolean pinCambiado;
+    @Enumerated(EnumType.STRING)
     private TarjetaTipo tipo;
     private BigDecimal limite;
     private BigDecimal limiteCredito;

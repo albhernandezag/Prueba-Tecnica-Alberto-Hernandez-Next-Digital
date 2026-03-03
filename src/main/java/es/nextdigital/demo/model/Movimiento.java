@@ -16,6 +16,7 @@ public class Movimiento {
     private Long id;
 
     private BigDecimal cantidad;
+    @Enumerated(EnumType.STRING)
     private MovimientoTipo tipo;
     private LocalDateTime fecha;
     private String descripcion;
